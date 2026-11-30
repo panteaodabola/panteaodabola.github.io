@@ -26,7 +26,7 @@ window.PANTEAO_LINKS = {
     alt: 'Capa do episódio 1: os 10 clubes mais tradicionais da Libertadores',
   },
 
-  // Os bilhetes, na ordem em que aparecem. `icone`: youtube, instagram, tiktok, x, facebook.
+  // Os bilhetes, na ordem em que aparecem. `icone`: youtube, instagram, tiktok, x, facebook, threads, kwai.
   redes: [
     { ativo: true, icone: 'youtube', nome: 'YouTube', arroba: '@panteaodabola',
       texto: 'Os episódios completos', url: 'https://www.youtube.com/@panteaodabola?sub_confirmation=1' },
@@ -36,9 +36,13 @@ window.PANTEAO_LINKS = {
       texto: 'A história da Libertadores em curtos', url: 'https://www.tiktok.com/@panteao.da.bola' },
     { ativo: true, icone: 'x', nome: 'X', arroba: '@panteaodabola',
       texto: 'Números e conversa sobre cada jogo', url: 'https://x.com/PanteaoDaBola' },
-    // Ligar quando a Página do Facebook existir (docs/redes-sociais/estreia/FACEBOOK.md).
-    { ativo: false, icone: 'facebook', nome: 'Facebook', arroba: 'panteaodabola',
-      texto: 'Vídeos e posts com link', url: 'https://www.facebook.com/panteaodabola' },
+    { ativo: true, icone: 'facebook', nome: 'Facebook', arroba: 'Panteão da Bola',
+      texto: 'Vídeos e posts com link', url: 'https://www.facebook.com/profile.php?id=61597189526048' },
+    // Ligar quando o perfil existir (docs/redes-sociais/estreia/THREADS-KWAI.md).
+    { ativo: false, icone: 'threads', nome: 'Threads', arroba: '@panteaodabola',
+      texto: 'Conversa sobre cada jogo', url: 'https://www.threads.com/@panteaodabola' },
+    { ativo: false, icone: 'kwai', nome: 'Kwai', arroba: '@panteaodabola',
+      texto: 'Os curtos da Libertadores', url: 'https://www.kwai.com/@panteaodabola' },
   ],
 
   // Curtos recentes (até uns 4). O mais novo em cima. Nada que revele posição do ranking antes da hora.
