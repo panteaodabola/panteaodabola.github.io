@@ -54,7 +54,7 @@ window.PANTEAO_LINKS = {
 
   contato: {
     ativo: true,
-    email: 'panteao.futebol@gmail.com',
+    email: 'panteaodabola.contato@gmail.com',
     texto: 'Parcerias, correções e sugestões de pauta',
   },
 
