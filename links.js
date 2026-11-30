@@ -38,8 +38,8 @@ window.PANTEAO_LINKS = {
       texto: 'Números e conversa sobre cada jogo', url: 'https://x.com/PanteaoDaBola' },
     { ativo: true, icone: 'facebook', nome: 'Facebook', arroba: 'Panteão da Bola',
       texto: 'Vídeos e posts com link', url: 'https://www.facebook.com/profile.php?id=61597189526048' },
-    // Ligar quando o perfil existir (docs/redes-sociais/estreia/THREADS-KWAI.md).
-    { ativo: false, icone: 'threads', nome: 'Threads', arroba: '@panteaodabola',
+    // Kwai: ligar quando o perfil existir (docs/redes-sociais/estreia/THREADS-KWAI.md).
+    { ativo: true, icone: 'threads', nome: 'Threads', arroba: '@panteaodabola',
       texto: 'Conversa sobre cada jogo', url: 'https://www.threads.com/@panteaodabola' },
     { ativo: false, icone: 'kwai', nome: 'Kwai', arroba: '@panteaodabola',
       texto: 'Os curtos da Libertadores', url: 'https://www.kwai.com/@panteaodabola' },
